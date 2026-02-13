@@ -167,7 +167,7 @@ def process_excel_file(excel_file_path):
 
                 titre = f"Réponses {scope}"
 
-                c.setFont("Helvetica-Bold", 15)
+                c.setFont("Helvetica-Bold", 13)
                 c.drawString(20, 810, titre)
 
 
@@ -219,9 +219,9 @@ def process_excel_file(excel_file_path):
 
 
                 c.drawString(35, 700, f"Nombre de répondants au questionnaire: {len(df_subset)}")
-                c.drawString(35,690, f"Période de réponse au questionnaire : du {df['date'].min().strftime('%d/%m/%Y')} au {df['date'].max().strftime('%d/%m/%Y')}")
-                c.drawImage(logo_path, x=550, y=800, width=30, height=34)
-                c.drawImage(logo_path_FT, x=480, y=800, width=60, height=27)
+                c.drawString(35,690, f"Période de réponse au questionnaire : du {df_subset['date'].min().strftime('%d/%m/%Y')} au {df_subset['date'].max().strftime('%d/%m/%Y')}")
+                c.drawImage(logo_path, x=550, y=805, width=30, height=34)
+                c.drawImage(logo_path_FT, x=480, y=810, width=60, height=27)
                 page_number_text = f"Page {c.getPageNumber()}"
                 c.setFont("Times-Roman", 10)
                 c.drawCentredString(297, 20, page_number_text)
@@ -247,8 +247,8 @@ def process_excel_file(excel_file_path):
                 c.setStrokeColor("#5C0F38")
                 c.setLineWidth(3)
                 c.setFont("Times-Roman", 12)
-                c.drawImage(logo_path, x=550, y=800, width=30, height=34)
-                c.drawImage(logo_path_FT, x=480, y=800, width=60, height=27)
+                c.drawImage(logo_path, x=550, y=805, width=30, height=34)
+                c.drawImage(logo_path_FT, x=480, y=810, width=60, height=27)
                 page_number_text = f"Page {c.getPageNumber()}"
                 c.setFont("Times-Roman", 10)
                 c.drawCentredString(297, 20, page_number_text)
@@ -270,8 +270,8 @@ def process_excel_file(excel_file_path):
                 draw_image_preserving_ratio(c, image_folder/file_names['sect_4'], x=50, y=30, target_width=500) #création FT
 
                 c.showPage()
-                c.drawImage(logo_path, x=550, y=800, width=30, height=34)
-                c.drawImage(logo_path_FT, x=480, y=800, width=60, height=27)
+                c.drawImage(logo_path, x=550, y=805, width=30, height=34)
+                c.drawImage(logo_path_FT, x=480, y=810, width=60, height=27)
                 page_number_text = f"Page {c.getPageNumber()}"
                 c.setFont("Times-Roman", 10)
                 c.drawCentredString(297, 20, page_number_text)
@@ -287,8 +287,8 @@ def process_excel_file(excel_file_path):
 
 
                 c.showPage()
-                c.drawImage(logo_path, x=550, y=800, width=30, height=34)
-                c.drawImage(logo_path_FT, x=480, y=800, width=60, height=27)
+                c.drawImage(logo_path, x=550, y=805, width=30, height=34)
+                c.drawImage(logo_path_FT, x=480, y=810, width=60, height=27)
                 page_number_text = f"Page {c.getPageNumber()}"
                 c.setFont("Times-Roman", 10)
                 c.drawCentredString(297, 20, page_number_text)
@@ -308,8 +308,8 @@ def process_excel_file(excel_file_path):
                 draw_image_preserving_ratio(c, image_folder/file_names['sect_7'], x=20, y=30, target_width=430)
 
                 c.showPage()
-                c.drawImage(logo_path, x=550, y=800, width=30, height=34)
-                c.drawImage(logo_path_FT, x=480, y=800, width=60, height=27)
+                c.drawImage(logo_path, x=550, y=805, width=30, height=34)
+                c.drawImage(logo_path_FT, x=480, y=810, width=60, height=27)
                 page_number_text = f"Page {c.getPageNumber()}"
                 c.setFont("Times-Roman", 10)
                 c.drawCentredString(297, 20, page_number_text)
@@ -333,8 +333,8 @@ def process_excel_file(excel_file_path):
 
 
                 #CONCLUSION
-                c.drawImage(logo_path, x=550, y=800, width=30, height=34)
-                c.drawImage(logo_path_FT, x=480, y=800, width=60, height=27)
+                c.drawImage(logo_path, x=550, y=805, width=30, height=34)
+                c.drawImage(logo_path_FT, x=480, y=810, width=60, height=27)
                 page_number_text = f"Page {c.getPageNumber()}"
                 c.setFont("Times-Roman", 10)
                 c.drawCentredString(297, 20, page_number_text)
@@ -399,8 +399,8 @@ def process_excel_file(excel_file_path):
 
                 def add_header_footer(c):
 
-                    c.drawImage(logo_path, x=550, y=800, width=30, height=34)
-                    c.drawImage(logo_path_FT, x=480, y=800, width=60, height=27)
+                    c.drawImage(logo_path, x=550, y=805, width=30, height=34)
+                    c.drawImage(logo_path_FT, x=480, y=810, width=60, height=27)
                     page_number_text = f"Page {c.getPageNumber()}"
                     c.setFont("Times-Roman", 10)
                     c.drawCentredString(297, 20, page_number_text)
