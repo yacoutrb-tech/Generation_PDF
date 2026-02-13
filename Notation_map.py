@@ -323,6 +323,7 @@ section_schemes = {
             "Systématiquement": 1,
             "Parfois": 0.5,
             "Jamais": 0,
+            "Ne sait pas": 0,
             },
 
         "form_9": {
@@ -334,7 +335,7 @@ section_schemes = {
         "SPEL_9": {
             "Oui": 1,
             "Non": 0,
-            "Ne sait pas": 0, 
+            "Ne sait pas": 0,
         },
     },
 }
@@ -446,7 +447,7 @@ def calculate_section_score(df, section_name, return_type='both'):
         total_score = 0
         total_possible = 0
         n_respondents = len(df)
-        print("numéro de respondents is", n_respondents)
+
 
         # Multi-choix avec addition classique
         multi_value_columns = [
@@ -557,10 +558,7 @@ def calculate_section_score(df, section_name, return_type='both'):
             else:
                 continue
 
-            print(
-                f"Column '{column}': {scores.sum()} points "
-                f"(max possible: {max_per_row * n_respondents})"
-            )
+
 
             total_score += scores.sum()
             total_possible += max_per_row * n_respondents
@@ -572,7 +570,7 @@ def calculate_section_score(df, section_name, return_type='both'):
                 total_possible / n_respondents
             )
             percentage = (raw_score / max_score) * 100 if max_score > 0 else 0
-            print("Pourcentage", percentage)
+
 
             if return_type == 'percentage':
                 return percentage
